@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moataz Mohamed | Frontend &amp; Full-Stack Developer</title>
+  <meta name="description" content="Moataz Mohamed is a frontend and full-stack developer in Alexandria, Egypt. He builds Arabic-first web products with React, Next.js and TypeScript. 60+ projects shipped.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Moataz Mohamed | Frontend &amp; Full-Stack Developer">
+  <meta property="og:description" content="Arabic-first web products, built page by page. Projects, case study and contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og-cover.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- الهيدر والمنيو -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Moataz <em>Mohamed</em></span>
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch between dark and light theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="is-current" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- أول حاجة المستخدم بيشوفها -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Alexandria, Egypt</p>
+          <h1>I build web products that Arabic speakers <span>actually use</span>.</h1>
+          <p class="hero-lead">
+            I am Moataz Mohamed, a frontend and full-stack developer. Most of what I ship is
+            Arabic-first: a job marketplace for my university, a contest platform for the ICPC team,
+            and a quiet site that people open every day. This site is five pages, written by hand.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html">See the projects</a>
+            <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>60+</strong><span>projects shipped</span></div>
+            <div><strong>80+</strong><span>repositories on GitHub</span></div>
+            <div><strong>2+</strong><span>years writing code</span></div>
+          </div>
+        </div>
+
+        <figure class="hero-art">
+          <img src="images/hero-art.webp" alt="Gold geometric artwork: a circle of thin lines over a black grid, with the letter M in the centre." width="1000" height="1150">
+          <figcaption>Original artwork, drawn for this site</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- مشاريع مختارة -->
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2 class="section-title" id="featured-title">Three products people open every week</h2>
+          <p>Different problems, same habit: build it small, make it work on a phone, ship it.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="project-card">
+            <figure>
+              <img src="images/work-batu.webp" alt="Gold line drawing of a hub with spokes pointing out to smaller nodes." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Marketplace</p>
+              <h3>BATU Talent Hub</h3>
+              <p>A skills and jobs marketplace for the students of my university. Students post what they can do, companies post what they need.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">Supabase</span>
+                <span class="chip">Telegram bot</span>
+              </div>
+              <div class="card-links">
+                <a href="project.html">Read the case study</a>
+                <a href="https://batu-hub.vercel.app/" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure>
+              <img src="images/work-icpc.webp" alt="Gold curly braces over a dark panel, drawn as a symbol for a code contest." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Platform</p>
+              <h3>ICPC Hub</h3>
+              <p>Training and contest platform for competitive programming: 500 problems with tests and hints, a contest simulation, and a coach dashboard.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">Postgres</span>
+                <span class="chip">Judge0</span>
+              </div>
+              <div class="card-links">
+                <a href="https://icpc-hub.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure>
+              <img src="images/work-rahma.webp" alt="Gold arch shape with a small lamp at the centre, drawn as a calm doorway." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Community</p>
+              <h3>Rahma &amp; Noor</h3>
+              <p>A calm Islamic site I built as a sadaqa jariya for my grandmother. Anyone can add a name and get a private page that prays for them.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">PWA</span>
+                <span class="chip">Push</span>
+              </div>
+              <div class="card-links">
+                <a href="https://rahma-noor.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- طريقة الشغل -->
+    <section class="section-tight" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How I work</p>
+          <h2 class="section-title" id="pillars-title">Small pages, real data, no filler</h2>
+        </div>
+        <div class="pillars">
+          <div class="pillar">
+            <span class="pillar-index">01</span>
+            <h3>Frontend that holds up</h3>
+            <p>Layouts with Flexbox and Grid, checked at 375px, 768px and 1280px. No horizontal scroll, no text sitting on top of other text.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-index">02</span>
+            <h3>Full-stack, not a mock</h3>
+            <p>Real databases, real auth, real error states. When a project needs a form, the form saves something somewhere.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-index">03</span>
+            <h3>Arabic first</h3>
+            <p>Right to left from the first line of CSS, not patched on at the end. English comes second when the audience needs it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- عن الموقع نفسه -->
+    <section class="section-tight" aria-labelledby="build-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">About this build</p>
+          <h2 class="section-title" id="build-title">Five pages, no framework, no template</h2>
+          <p>
+            This site is the Web Workshop project: five HTML pages sharing one stylesheet and three
+            small JavaScript files. The menu, the live project filter, the theme switch and the form
+            validation are written from scratch. The artwork is drawn for this site, and the images
+            are compressed WebP.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- بانر تواصل -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>Want the code, or want to talk about a project?</h2>
+          <p>The repository is public and the contact form works.</p>
+        </div>
+        <div class="hero-actions" style="margin: 0;">
+          <a class="btn btn-primary" href="contact.html">Contact me</a>
+          <a class="btn btn-ghost" href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Moataz Mohamed</p>
+        <p>Frontend and full-stack developer in Alexandria, Egypt. Arabic-first products, built to be used.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Elsewhere</h2>
+        <ul>
+          <li><a href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:mtzm2225@gmail.com">mtzm2225@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Moataz Mohamed. Web Workshop project.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
