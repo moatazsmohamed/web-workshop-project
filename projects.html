@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects by Moataz Mohamed | Platforms and Web Apps</title>
+  <meta name="description" content="Eight projects by Moataz Mohamed: BATU Talent Hub, Sanad, ICPC Hub, Engezny, Motrix Hub, Nexora, TRACE and Rahma &amp; Noor. Search and filter by type.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Projects by Moataz Mohamed">
+  <meta property="og:description" content="Platforms, marketplaces and web apps, with the stack behind each one.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og-cover.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- الهيدر والمنيو -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Moataz <em>Mohamed</em></span>
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch between dark and light theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="is-current" aria-current="page">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- عنوان الصفحة -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Projects</p>
+          <h1 class="section-title">Eight things I built, and what each one solves</h1>
+          <p>
+            Some are live products with real users, some are still growing. Search by name or
+            technology, or filter by type.
+          </p>
+        </div>
+
+        <!-- البحث والفلتر -->
+        <div class="toolbar">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <label class="sr-only" for="projectSearch">Search projects</label>
+            <input type="search" id="projectSearch" placeholder="Search a project or a technology" autocomplete="off">
+          </div>
+
+          <div class="filters" role="group" aria-label="Filter projects by type">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="platforms" aria-pressed="false">Platforms</button>
+            <button class="filter-btn" type="button" data-filter="marketplace" aria-pressed="false">Marketplace</button>
+            <button class="filter-btn" type="button" data-filter="apps" aria-pressed="false">Web apps</button>
+            <button class="filter-btn" type="button" data-filter="community" aria-pressed="false">Community</button>
+          </div>
+        </div>
+
+        <div class="results-line">
+          <p><span id="resultCount">8</span> projects shown</p>
+          <button type="button" id="resetFilters">Reset filters</button>
+        </div>
+
+        <!-- كروت المشاريع -->
+        <div class="card-grid">
+          <article class="project-card" data-category="marketplace" data-search="batu talent hub marketplace jobs students university next.js supabase telegram bot vercel">
+            <figure>
+              <img src="images/work-batu.webp" alt="Gold line drawing of a hub with spokes pointing out to smaller nodes." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Marketplace</p>
+              <h3>BATU Talent Hub</h3>
+              <p>A skills and jobs marketplace for my university: students list what they can do, and the admin can broadcast a new opening to everyone at once.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">Supabase</span>
+                <span class="chip">Telegram bot</span>
+              </div>
+              <div class="card-links">
+                <a href="project.html">Case study</a>
+                <a href="https://batu-hub.vercel.app/" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="platforms" data-search="sanad university platform library community kanban hono trpc drizzle postgres react telegram 107 universities">
+            <figure>
+              <img src="images/work-sanad.webp" alt="Gold line drawing of connected nodes forming a wide network." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Platform</p>
+              <h3>Sanad (سند)</h3>
+              <p>A university platform with role-based accounts, a library, a community feed, project boards with a kanban view, and 107 Egyptian universities seeded in.</p>
+              <div class="chips">
+                <span class="chip">Hono</span>
+                <span class="chip">tRPC</span>
+                <span class="chip">Postgres</span>
+              </div>
+              <div class="card-links">
+                <a href="https://github.com/moatazsmohamed/sanad-showcase" target="_blank" rel="noopener">Showcase repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="platforms" data-search="icpc hub competitive programming contests problems judge0 coach dashboard postgres next.js arabic english">
+            <figure>
+              <img src="images/work-icpc.webp" alt="Gold curly braces over a dark panel, drawn as a symbol for a code contest." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Platform</p>
+              <h3>ICPC Hub</h3>
+              <p>Training and contest platform for competitive programming: 500 original problems with tests and hints, a contest simulation, and a coach dashboard.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">Postgres</span>
+                <span class="chip">Judge0</span>
+              </div>
+              <div class="card-links">
+                <a href="https://icpc-hub.vercel.app" target="_blank" rel="noopener">Live site</a>
+                <a href="https://github.com/moatazsmohamed/icpc-hub" target="_blank" rel="noopener">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="platforms" data-search="engezny personal os dashboard tasks notes calendar inbox ai agents next.js react supabase">
+            <figure>
+              <img src="images/work-engezny.webp" alt="Gold grid of small squares with one filled tile, drawn as a personal dashboard." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Platform</p>
+              <h3>Engezny (انجزني)</h3>
+              <p>A personal dashboard that holds my inbox, tasks, notes, calendar and projects in one place, with an activity log for everything that changed.</p>
+              <div class="chips">
+                <span class="chip">Next.js 16</span>
+                <span class="chip">React 19</span>
+                <span class="chip">Supabase</span>
+              </div>
+              <div class="card-links">
+                <a href="https://engeznyyy.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="platforms" data-search="motrix hub command center deployments monitoring github vercel cloudflare next.js supabase vault">
+            <figure>
+              <img src="images/work-motrix.webp" alt="Gold diamond outline inside a square frame, drawn as a control panel mark." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Platform</p>
+              <h3>Motrix Hub</h3>
+              <p>One dashboard for all my projects: repositories, deployments, site health checks and a small approvals queue, so I stop opening ten tabs.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">Supabase</span>
+                <span class="chip">GitHub API</span>
+              </div>
+              <div class="card-links">
+                <a href="https://motrix-hub.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="apps" data-search="nexora alarms life os reminders snooze supabase iphone app swift">
+            <figure>
+              <img src="images/work-nexora.webp" alt="Gold concentric rings with a single tick mark, drawn as a clock face." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Web app</p>
+              <h3>Nexora</h3>
+              <p>A small life OS that started as an alarm app: real alarms with days, snooze and edit, syncing with an iPhone app through the same database.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">Supabase</span>
+                <span class="chip">Swift</span>
+              </div>
+              <div class="card-links">
+                <a href="https://nexora-mm.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="apps" data-search="trace asset tracking qr codes approvals handover inspection overdue alerts next.js tidb esp32">
+            <figure>
+              <img src="images/work-trace.webp" alt="Gold square made of small modules with a QR-like pattern inside, drawn as an asset tag." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Web app</p>
+              <h3>TRACE</h3>
+              <p>Asset tracking for equipment that moves between people: request, approval, handover, receipt, return, inspection, and an immutable log of every step.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">TiDB</span>
+                <span class="chip">QR labels</span>
+              </div>
+              <div class="card-links">
+                <a href="https://trace-neon-xi.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="community" data-search="rahma noor رحمة ونور sadaqa jariya quran khatma dua pwa push notifications next.js">
+            <figure>
+              <img src="images/work-rahma.webp" alt="Gold arch shape with a small lamp at the centre, drawn as a calm doorway." width="1200" height="750">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Community</p>
+              <h3>Rahma &amp; Noor</h3>
+              <p>A calm Islamic site built as a sadaqa jariya for my grandmother. Anyone can add a name and get a private page that prays for them, and a Quran khatma can be shared.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">PWA</span>
+                <span class="chip">Push</span>
+              </div>
+              <div class="card-links">
+                <a href="https://rahma-noor.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- حالة إن البحث مالوش نتيجة -->
+        <div class="empty-state is-hidden" id="emptyState">
+          <h3>Nothing matched that search</h3>
+          <p>Try a shorter word, or press reset to see all eight projects again.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- بانر -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>There are more in the repositories</h2>
+          <p>Smaller experiments, course work and things that never got a name.</p>
+        </div>
+        <div class="hero-actions" style="margin: 0;">
+          <a class="btn btn-primary" href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">Open GitHub</a>
+          <a class="btn btn-ghost" href="contact.html">Ask me about one</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Moataz Mohamed</p>
+        <p>Frontend and full-stack developer in Alexandria, Egypt. Arabic-first products, built to be used.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Elsewhere</h2>
+        <ul>
+          <li><a href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:mtzm2225@gmail.com">mtzm2225@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Moataz Mohamed. Web Workshop project.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>
