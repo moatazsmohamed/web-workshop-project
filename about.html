@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Moataz Mohamed | Developer in Alexandria</title>
+  <meta name="description" content="Who is Moataz Mohamed: a frontend and full-stack developer from Alexandria who builds Arabic-first products, how he started, and the tools he uses every day.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="About Moataz Mohamed">
+  <meta property="og:description" content="How he started, what he builds, and the tools he reaches for.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="images/og-cover.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- الهيدر والمنيو -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Moataz <em>Mohamed</em></span>
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch between dark and light theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="is-current" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- تعريف سريع -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">About me</p>
+          <h1 class="section-title">A developer from Alexandria who ships in Arabic first</h1>
+        </div>
+
+        <div class="about-grid">
+          <figure class="about-portrait">
+            <img src="images/about-art.webp" alt="Gold line artwork: three orbits crossing over a dark grid, with a small marker on the outer orbit." width="900" height="900">
+          </figure>
+
+          <div class="about-text">
+            <p>
+              My name is Moataz Mohamed. I build websites and web apps, mostly for people around me:
+              students at my university, a team that needs somewhere to practise, a family member who
+              wanted one quiet page.
+            </p>
+            <p>
+              I started with plain HTML and CSS, then JavaScript, then React and Next.js. At some
+              point the pages stopped being enough and I needed real databases, real login, real error
+              states. Now most of my work is full-stack: <strong>TypeScript and Next.js on the front</strong>,
+              <strong>Postgres or Supabase behind it</strong>, deployed on Vercel.
+            </p>
+            <p>
+              The part I care about most is the one people touch. A page should open on a phone that
+              is three years old, in Arabic, with the text where it belongs and nothing jumping
+              around while it loads.
+            </p>
+            <p class="muted">
+              Outside of building: I follow competitive programming, I read about systems, and I keep
+              a long list of small ideas that will probably all get built eventually.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="projects.html">See the projects</a>
+              <a class="btn btn-ghost" href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- الطريق -->
+    <section class="section-tight" aria-labelledby="path-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The short version</p>
+          <h2 class="section-title" id="path-title">How I got here</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Static pages, no idea what I was doing</h3>
+            <p>First pages were HTML and CSS copied by hand until the layout stopped fighting me. That is where I learned that a page is boxes inside boxes.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>JavaScript made the pages answer back</h3>
+            <p>Buttons that did something, forms that checked themselves before sending. The first time a form showed an error under the field instead of an alert box, it clicked.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>React, then Next.js</h3>
+            <p>Components, routing, and a lot of reading about where data should live. Next.js became my default for anything bigger than three pages.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Real databases and real users</h3>
+            <p>Postgres and Supabase, auth, migrations, permissions. A product with one real user teaches you more than ten tutorials.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Now</h3>
+            <p>Building platforms with actual traffic: a talent hub for my university, a contest platform for the ICPC team, and a handful of smaller products in between.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المهارات -->
+    <section class="section-tight" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Tools</p>
+          <h2 class="section-title" id="skills-title">What I work with</h2>
+          <p>Ordered by how often I open them, not by how impressive they sound.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h3>Frontend</h3>
+            <ul>
+              <li><b>HTML5</b><span>daily</span></li>
+              <li><b>CSS3, Flexbox, Grid</b><span>daily</span></li>
+              <li><b>JavaScript (ES6+)</b><span>daily</span></li>
+              <li><b>React</b><span>daily</span></li>
+              <li><b>Next.js</b><span>daily</span></li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3>Backend &amp; data</h3>
+            <ul>
+              <li><b>Node.js</b><span>often</span></li>
+              <li><b>TypeScript</b><span>often</span></li>
+              <li><b>Postgres</b><span>often</span></li>
+              <li><b>Supabase</b><span>often</span></li>
+              <li><b>REST APIs</b><span>often</span></li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3>Tooling</h3>
+            <ul>
+              <li><b>Git &amp; GitHub</b><span>daily</span></li>
+              <li><b>GitHub Actions</b><span>often</span></li>
+              <li><b>Vercel</b><span>daily</span></li>
+              <li><b>Figma</b><span>sometimes</span></li>
+              <li><b>Python, C++</b><span>coursework</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- بانر -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>Open to a project, a team, or a question</h2>
+          <p>Send a message and tell me what you are building.</p>
+        </div>
+        <div class="hero-actions" style="margin: 0;">
+          <a class="btn btn-primary" href="contact.html">Contact me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Moataz Mohamed</p>
+        <p>Frontend and full-stack developer in Alexandria, Egypt. Arabic-first products, built to be used.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Elsewhere</h2>
+        <ul>
+          <li><a href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:mtzm2225@gmail.com">mtzm2225@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Moataz Mohamed. Web Workshop project.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
