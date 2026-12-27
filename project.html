@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Study: BATU Talent Hub | Moataz Mohamed</title>
+  <meta name="description" content="How BATU Talent Hub was built: the problem, the database, the admin broadcast tool and the Telegram bot. A case study by Moataz Mohamed.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Case Study: BATU Talent Hub">
+  <meta property="og:description" content="A marketplace for university students: the problem, the build, and what happened after launch.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="images/work-batu.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- الهيدر والمنيو -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Moataz <em>Mohamed</em></span>
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch between dark and light theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html" class="is-current" aria-current="page">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- عنوان الكيس ستادي -->
+    <section class="case-head">
+      <div class="container">
+        <p class="eyebrow">Case study</p>
+        <h1>BATU Talent Hub</h1>
+        <p>
+          A marketplace where students at my university publish the skills they have, and where the
+          university can reach every one of them with a single message. I designed it, built the
+          frontend and the database, and shipped it live.
+        </p>
+
+        <dl class="case-meta">
+          <div>
+            <dt>Role</dt>
+            <dd>Design, frontend, database</dd>
+          </div>
+          <div>
+            <dt>Stack</dt>
+            <dd>Next.js, Supabase, Telegram Bot API</dd>
+          </div>
+          <div>
+            <dt>Year</dt>
+            <dd>2026</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd><a href="https://batu-hub.vercel.app/" target="_blank" rel="noopener">Live</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- التابات -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="tabs" role="tablist" aria-label="Case study sections">
+          <button class="tab" id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="panel-overview">Overview</button>
+          <button class="tab" id="tab-challenge" type="button" role="tab" aria-selected="false" aria-controls="panel-challenge" tabindex="-1">The problem</button>
+          <button class="tab" id="tab-build" type="button" role="tab" aria-selected="false" aria-controls="panel-build" tabindex="-1">How I built it</button>
+          <button class="tab" id="tab-result" type="button" role="tab" aria-selected="false" aria-controls="panel-result" tabindex="-1">Result</button>
+        </div>
+
+        <div class="tab-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+          <h2>What it is</h2>
+          <p>
+            BATU Talent Hub is a job and skills marketplace for the students of Borg El Arab
+            Technological University. A student creates a profile, lists the skills they actually
+            have, and can be found. A company or a team that needs a designer, a frontend developer
+            or someone to run social media can look through the profiles instead of asking in five
+            different group chats.
+          </p>
+          <p>
+            The university side has an admin panel. From there the admin can add an opportunity and
+            push it to everyone at once: inside the site, as a phone notification, and through a
+            Telegram bot for the students who linked their account.
+          </p>
+
+          <figure class="case-figure">
+            <img src="images/work-batu.webp" alt="Gold line drawing of a hub with spokes pointing out to smaller nodes, the mark I drew for the project." width="1200" height="750">
+            <figcaption>The mark I drew for the project: one centre, many students.</figcaption>
+          </figure>
+
+          <h3>Who it is for</h3>
+          <ul>
+            <li>Students who have a skill and no place to show it.</li>
+            <li>Small companies and teams looking for cheap, local, motivated work.</li>
+            <li>The university, which needed one channel that reaches everyone.</li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="panel-challenge" role="tabpanel" aria-labelledby="tab-challenge" hidden>
+          <h2>The problem</h2>
+          <p>
+            Every opportunity at the university moved through Facebook groups and WhatsApp. That
+            created three problems that were easy to see and hard to fix:
+          </p>
+          <ul>
+            <li><strong>Nothing was searchable.</strong> A post from two weeks ago was gone, and the same question came back every month.</li>
+            <li><strong>Nobody knew who could do what.</strong> Skills lived in people's heads, not in a list.</li>
+            <li><strong>Announcements reached half the students.</strong> There was no single channel, so the admin had to repeat the message everywhere and hope.</li>
+          </ul>
+          <p>
+            I wanted one place where a profile is a profile, an opportunity is an opportunity, and a
+            notification actually arrives. That meant a real database and real accounts, not a form
+            that sends an email.
+          </p>
+          <h3>Constraints I set myself</h3>
+          <ul>
+            <li>Must work on a cheap Android phone before it works on a laptop.</li>
+            <li>Arabic first, English second.</li>
+            <li>Free hosting, no paid service behind it.</li>
+            <li>A student should be able to finish a profile in under two minutes.</li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build" hidden>
+          <h2>How I built it</h2>
+          <p>
+            Next.js for the pages, Supabase for the database and authentication, and Vercel for
+            hosting. The structure is boring on purpose:
+          </p>
+          <ul>
+            <li><strong>Profiles table</strong> with skills as a list, a short bio and a contact field, protected by row level security so a student can only edit their own row.</li>
+            <li><strong>Opportunities table</strong> that the admin writes to, with a public read policy.</li>
+            <li><strong>Broadcast tool</strong> in the admin panel: one button writes a notification row, sends a push to subscribed devices, and posts the same message through the Telegram bot.</li>
+            <li><strong>Search and filters</strong> on the browse page, so a company can narrow the list by skill instead of scrolling.</li>
+          </ul>
+
+          <h3>Details that took the longest</h3>
+          <ul>
+            <li>The empty states. A marketplace with four profiles looks broken, so every empty list explains what to do next.</li>
+            <li>The mobile layout. Two columns of cards on a 375px screen turns into unreadable text, so it drops to one column with the skill chips wrapping under the name.</li>
+            <li>The broadcast flow. If the push fails, the notification still has to land inside the site, so the three channels fail separately instead of together.</li>
+          </ul>
+
+          <figure class="case-figure">
+            <img src="images/og-cover.webp" alt="Dark cover artwork with thin gold lines and the words Moataz Mohamed." width="1200" height="630">
+            <figcaption>The cover artwork I drew for the project and its share card.</figcaption>
+          </figure>
+        </div>
+
+        <div class="tab-panel" id="panel-result" role="tabpanel" aria-labelledby="tab-result" hidden>
+          <h2>Result</h2>
+          <p>
+            The site is live at <a class="gold" href="https://batu-hub.vercel.app/" target="_blank" rel="noopener">batu-hub.vercel.app</a>
+            and students use it to publish their skills. The broadcast tool is the part that changed
+            the most: the admin stopped repeating the same announcement in four groups.
+          </p>
+
+          <h3>What I would change</h3>
+          <ul>
+            <li>Company accounts should be separate from student accounts, with a verification step.</li>
+            <li>The Telegram bot should be the first thing a new student sees, not an option buried in settings.</li>
+            <li>Add a simple stats page for the university: how many profiles, which skills are missing.</li>
+          </ul>
+
+          <h3>What it taught me</h3>
+          <p>
+            A marketplace is not the list of people. It is the reason someone opens the list. Once I
+            started writing the pages from the company's side, the student side got simpler too.
+          </p>
+          <p>
+            <a class="btn btn-ghost" href="https://batu-hub.vercel.app/" target="_blank" rel="noopener">Open the live site</a>
+          </p>
+        </div>
+
+        <!-- المشروع اللي بعده -->
+        <div class="next-project">
+          <div>
+            <span>Next project</span>
+            <a href="projects.html">ICPC Hub: contests, problems and a coach dashboard</a>
+          </div>
+          <a class="btn btn-ghost" href="projects.html">All projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Moataz Mohamed</p>
+        <p>Frontend and full-stack developer in Alexandria, Egypt. Arabic-first products, built to be used.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Elsewhere</h2>
+        <ul>
+          <li><a href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:mtzm2225@gmail.com">mtzm2225@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Moataz Mohamed. Web Workshop project.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
