@@ -17,8 +17,8 @@
       input: document.getElementById("name"),
       error: document.getElementById("nameError"),
       validate: function (value) {
-        if (value.trim() === "") return "من فضلك اكتب اسمك.";
-        if (value.trim().length < 3) return "الاسم قصير، 3 حروف على الأقل.";
+        if (value.trim() === "") return "Please enter your name.";
+        if (value.trim().length < 3) return "Your name needs at least 3 characters.";
         return "";
       }
     },
@@ -26,8 +26,8 @@
       input: document.getElementById("email"),
       error: document.getElementById("emailError"),
       validate: function (value) {
-        if (value.trim() === "") return "الإيميل مطلوب.";
-        if (!emailPattern.test(value.trim())) return "الإيميل مش صحيح، مثال: name@site.com";
+        if (value.trim() === "") return "Email is required.";
+        if (!emailPattern.test(value.trim())) return "That email does not look right. Example: name@site.com";
         return "";
       }
     },
@@ -35,7 +35,7 @@
       input: document.getElementById("subject"),
       error: document.getElementById("subjectError"),
       validate: function (value) {
-        if (value === "") return "اختار موضوع الرسالة.";
+        if (value === "") return "Choose a subject for your message.";
         return "";
       }
     },
@@ -43,8 +43,8 @@
       input: document.getElementById("message"),
       error: document.getElementById("messageError"),
       validate: function (value) {
-        if (value.trim() === "") return "اكتب رسالتك الأول.";
-        if (value.trim().length < 15) return "الرسالة قصيرة، اكتب 15 حرف على الأقل.";
+        if (value.trim() === "") return "Write your message first.";
+        if (value.trim().length < 15) return "A little longer please, at least 15 characters.";
         return "";
       }
     }
@@ -148,7 +148,7 @@
     if (!allValid) {
       if (status) {
         status.classList.add("is-error");
-        status.textContent = "فيه خانة أو أكتر محتاجة تصليح، شوف الرسالة الحمرا تحتها.";
+        status.textContent = "Some fields need fixing. Check the red message under each one.";
       }
       if (firstInvalid) {
         firstInvalid.focus();
@@ -161,8 +161,8 @@
     if (status) {
       status.classList.add("is-success");
       status.textContent =
-        "شكرًا يا " + name + "، رسالتك وصلت. هرد عليك على " +
-        fields.email.input.value.trim() + " في أقرب وقت.";
+        "Thanks " + name + ", your message is ready. I will reply to " +
+        fields.email.input.value.trim() + " as soon as I can.";
       status.focus();
     }
 
