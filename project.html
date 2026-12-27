@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Case Study: ICPC Hub | Moataz Mohamed</title>
-  <meta name="description" content="An Arabic-first competitive-programming platform for ICPC teams: topic-based practice, step-by-step hints, an in-page editor, timed contests, and a coach dashboard.">
+  <meta name="description" content="How ICPC Hub was built: an Arabic-first training platform for ICPC teams, with a problem bank, graded hints, an in-page editor, timed contests and a coach dashboard.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Case Study: ICPC Hub">
   <meta property="og:description" content="An Arabic-first competitive-programming platform for ICPC teams: topic-based practice, step-by-step hints, an in-page editor, timed contests, and a coach dashboard.">
@@ -53,20 +53,162 @@
   </header>
 
   <main id="main">
+    <!-- عنوان الكيس ستادي -->
     <section class="case-head">
       <div class="container">
         <p class="eyebrow">Case study</p>
         <h1>ICPC Hub</h1>
-        <p>An Arabic-first competitive-programming platform for ICPC teams: topic-based practice, step-by-step hints, an in-page editor, timed contests, and a coach dashboard.</p>
+        <p>
+          A training platform for ICPC teams: a problem bank split by topic and level, hints that
+          open one step at a time, timed contests, and a dashboard the coach actually uses. I
+          designed it, built the frontend and the database, and it runs live with real problems.
+        </p>
+
+        <dl class="case-meta">
+          <div>
+            <dt>Role</dt>
+            <dd>Design, frontend, database</dd>
+          </div>
+          <div>
+            <dt>Stack</dt>
+            <dd>Next.js, Postgres, Judge0</dd>
+          </div>
+          <div>
+            <dt>Year</dt>
+            <dd>2026</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd><a href="https://icpc-hub.vercel.app" target="_blank" rel="noopener">Live</a></dd>
+          </div>
+        </dl>
       </div>
     </section>
 
+    <!-- التابات -->
     <section class="section-tight">
       <div class="container">
-        <figure class="case-figure" data-zoom>
-          <img src="images/shot-icpc.webp" alt="ICPC Hub live home page." width="1200" height="750" loading="eager" fetchpriority="high" decoding="sync">
-        </figure>
-        <p><a class="btn btn-ghost" href="https://icpc-hub.vercel.app" target="_blank" rel="noopener">Open the live site</a></p>
+        <div class="tabs" role="tablist" aria-label="Case study sections">
+          <button class="tab" id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="panel-overview">Overview</button>
+          <button class="tab" id="tab-challenge" type="button" role="tab" aria-selected="false" aria-controls="panel-challenge" tabindex="-1">The problem</button>
+          <button class="tab" id="tab-build" type="button" role="tab" aria-selected="false" aria-controls="panel-build" tabindex="-1">How I built it</button>
+          <button class="tab" id="tab-result" type="button" role="tab" aria-selected="false" aria-controls="panel-result" tabindex="-1">Result</button>
+        </div>
+
+        <div class="tab-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+          <h2>What it is</h2>
+          <p>
+            ICPC Hub is where a university team trains for the ICPC without a coach standing behind
+            every laptop. A student opens the problem bank, filters by topic and level, and solves
+            inside the browser. The hints are graded: a small nudge first, then the idea, then the
+            edge cases. The full solution never opens before an attempt.
+          </p>
+          <p>
+            The other half is for the coach: a dashboard that shows who solved what, which topics the
+            team is weak in, and what happened in the last contest, including a written report after
+            it ends.
+          </p>
+
+          <figure class="case-figure" data-zoom>
+            <img src="images/shot-icpc.webp" alt="Screenshot of the ICPC Hub home page as it looks live: the Arabic hero, the three main buttons, and the counters for problems, submissions and contests above the problem list." width="1200" height="750" loading="lazy" decoding="async">
+            <figcaption>The home page today, taken from icpc-hub.vercel.app: the hero, the three ways in, and the live counters above the problem list.</figcaption>
+          </figure>
+
+          <h3>Who it is for</h3>
+          <ul>
+            <li>Students who train alone and need to know which problem to open next.</li>
+            <li>Teams preparing for a contest season, who need one place for practice and contests.</li>
+            <li>A coach with ten students and no way to see all of them at once.</li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="panel-challenge" role="tabpanel" aria-labelledby="tab-challenge" hidden>
+          <h2>The problem</h2>
+          <p>
+            Training for the ICPC at a university usually looks the same everywhere: a shared folder
+            of PDFs, a group chat, and a coach who is also a student with his own problems to solve.
+            Three things break:
+          </p>
+          <ul>
+            <li><strong>Practice is unsorted.</strong> Problems arrive as one dump, so a beginner has no idea which one is the right difficulty for today.</li>
+            <li><strong>A hint is all or nothing.</strong> Asking for help gets you the full solution, so you learn the answer instead of the idea.</li>
+            <li><strong>Nobody sees the team.</strong> The coach finds out who is weak in dynamic programming after the contest, not before it.</li>
+          </ul>
+          <p>
+            I wanted one place where a problem knows its topic and its level, where help arrives in
+            steps, and where the coach can see the team before the scoreboard does.
+          </p>
+
+          <h3>Constraints I set myself</h3>
+          <ul>
+            <li>Arabic first and right to left from the first line, English second.</li>
+            <li>Runs on free hosting and a free code runner, with no paid judge behind it.</li>
+            <li>A problem opens in seconds on a phone, because that is where most of the practice happens.</li>
+            <li>A contest must not leak its problems before it starts.</li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build" hidden>
+          <h2>How I built it</h2>
+          <p>
+            Next.js for the pages and the API routes, Postgres for the data, Judge0 for running the
+            code, and Vercel for hosting. The structure is boring on purpose:
+          </p>
+          <ul>
+            <li><strong>Problem bank</strong> with over a thousand problems, each one carrying its topic, its level and its own tests. Nothing is copied from another judge; every statement is written for this platform.</li>
+            <li><strong>Graded hints</strong> stored per problem and opened in order, so the next hint only appears after the previous one was read.</li>
+            <li><strong>In-page editor</strong> with the language picker and a run button, so a student does not leave the page to test a line of code.</li>
+            <li><strong>Contests</strong> with a start time and a hidden problem list: a problem stays invisible until the contest opens, and the countdown reads its end time from the contest itself.</li>
+            <li><strong>Coach dashboard</strong> with the team list, solved counts per topic and the contest history.</li>
+            <li><strong>Post-contest report</strong> built from a handle and a contest id: estimated penalty, where the time went, and what to train next.</li>
+          </ul>
+
+          <h3>Details that took the longest</h3>
+          <ul>
+            <li>The hint order. A hint that gives away the approach is worse than no hint, so every problem's hints were written and then cut back.</li>
+            <li>The contest countdown. If the end time has not loaded yet, the page must not say the contest ended, because a student in the middle of a contest would close the tab.</li>
+            <li>The empty states. A new team has no submissions, and a dashboard full of zeros looks broken, so every empty list explains what to do next.</li>
+          </ul>
+
+          <h3>What I would add next</h3>
+          <ul>
+            <li>Team roles and a shared scoreboard, so a team trains as a team and not as five people.</li>
+            <li>A weakness map per team, built from the topics each member avoids.</li>
+            <li>A round strategy page for the last hour of a contest.</li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="panel-result" role="tabpanel" aria-labelledby="tab-result" hidden>
+          <h2>Result</h2>
+          <p>
+            The platform is live at <a class="gold" href="https://icpc-hub.vercel.app" target="_blank" rel="noopener">icpc-hub.vercel.app</a>.
+            The bank serves problems with real tests, the contests open and close on their own, and
+            the coach dashboard reads the team from the same data the students write.
+          </p>
+          <p>
+            The simulation is the part I am proud of: a full five-hour contest with twelve problems,
+            from the first submission to the final scoreboard and the report after it.
+          </p>
+
+          <h3>What it taught me</h3>
+          <p>
+            A training platform is not a list of problems. It is the reason a student opens the next
+            one. Once the hints were written from the student's side, the problem page got simpler,
+            and the dashboard stopped needing to explain itself.
+          </p>
+          <p>
+            <a class="btn btn-ghost" href="https://icpc-hub.vercel.app" target="_blank" rel="noopener">Open the live site</a>
+          </p>
+        </div>
+
+        <!-- المشروع اللي بعده -->
+        <div class="next-project">
+          <div>
+            <span>Next project</span>
+            <a href="projects.html">Motrix Hub: a command center for everything I ship</a>
+          </div>
+          <a class="btn btn-ghost" href="projects.html">All projects</a>
+        </div>
       </div>
     </section>
   </main>
