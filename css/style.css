@@ -842,7 +842,7 @@ p { margin: 0 0 1em; }
   .form-card { padding: 22px; }
   .case-meta { grid-template-columns: 1fr 1fr; }
   .toolbar { flex-direction: column; align-items: stretch; }
-  .search-field { max-width: none; }
+  .search-field { max-width: none; flex: 0 0 auto; }
 }
 
 /* ---------- احترام تقليل الحركة ---------- */
