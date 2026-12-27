@@ -793,6 +793,56 @@ p { margin: 0 0 1em; }
 .hero-grid > *:nth-child(2) { animation-delay: 0.1s; }
 
 
+/* ---------- صورة البورتفوليو في الهيرو ---------- */
+.hero-portrait-showcase { margin: 0; }
+.hero-portrait-card {
+  position: relative;
+  aspect-ratio: 5 / 6;
+  min-height: 360px;
+  max-height: 560px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: #080808;
+}
+.hero-portrait-wordmark {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  z-index: 0;
+  transform: translateX(-50%);
+  color: var(--gold);
+  font-family: var(--font-head);
+  font-size: clamp(3.2rem, 6.2vw, 5.8rem);
+  font-weight: 700;
+  letter-spacing: -0.07em;
+  line-height: 1;
+  white-space: nowrap;
+}
+.hero-portrait-image {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.footer-grid li .footer-portfolio {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: fit-content;
+}
+.footer-portfolio img {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: 0 0 auto;
+  border-radius: 0.35rem;
+  object-fit: contain;
+}
+
 /* ---------- عرض الشاشات الحقيقية ---------- */
 .hero-showcase { margin: 0; }
 .hero-showcase figcaption {
@@ -968,6 +1018,8 @@ p { margin: 0 0 1em; }
   .skills-grid,
   .footer-grid { grid-template-columns: 1fr; }
   .hero-stats { grid-template-columns: 1fr 1fr; }
+  .hero-portrait-card { aspect-ratio: 4 / 5; max-height: 480px; }
+  .hero-portrait-wordmark { font-size: clamp(2.9rem, 12vw, 4rem); }
   .hero h1 { font-size: 2rem; }
   .form-card { padding: 22px; }
   .case-meta { grid-template-columns: 1fr 1fr; }

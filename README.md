@@ -15,9 +15,8 @@ The visual identity is two colours and one accent: near-black background, off-wh
 gold for anything you can click or that needs attention. Two typefaces: Sora for headings, Inter
 for text. No flashing, no strong glow, nothing that moves on its own.
 
-Every picture on the site is a real screenshot of one of my live projects, not a drawing and not a
-stock photo. Each one was captured from the running site, cropped to 16:10, compressed to WebP, and
-given a descriptive `alt` text.
+Project screenshots are captured from the live products, cropped to 16:10, compressed to WebP, and
+given descriptive `alt` text. The home-page portrait and footer mark come from mo3taz.me.
 
 ## Pages
 
@@ -26,7 +25,7 @@ given a descriptive `alt` text.
 | Home | `index.html` | Intro, three featured projects, how I work, a note about this build |
 | About | `about.html` | Who I am, how I got here, the tools I use |
 | Projects | `projects.html` | Eight projects, each with a screenshot of the live site, a live search box and filters by type |
-| Case study | `project.html` | BATU Talent Hub: the problem, the build, the result, in four tabs, with three real screenshots |
+| Case study | `project.html` | ICPC Hub overview and live home screenshot |
 | Contact | `contact.html` | A validated contact form plus direct contact details |
 
 Every page has the same navigation bar and the same footer, with the current page marked in gold.
@@ -48,14 +47,12 @@ Each page has its own `<title>` and its own meta description.
 2. **Dark / light theme**: switches the whole palette and remembers the choice in `localStorage`.
 3. **Live project search and filters**: typing filters the eight projects by name, description or
    technology; the filter buttons narrow them by type; an empty state appears when nothing matches.
-4. **Tabs on the case study page**: four sections with `role="tablist"`, arrow key support and
-   `aria-selected`.
-5. **Form validation**: each field is checked on blur and on submit, the error message appears under
+4. **Form validation**: each field is checked on blur and on submit, the error message appears under
    that field, and a success message replaces the form state when everything is valid. The message
    is saved as a draft in `localStorage` while you type.
-6. **Scroll reveal**: sections fade up once when they enter the viewport, and the animation is
+5. **Scroll reveal**: sections fade up once when they enter the viewport, and the animation is
    skipped entirely when the system asks for reduced motion.
-7. **Screenshot viewer**: clicking any screenshot (or pressing Enter on it) opens it larger with its
+6. **Screenshot viewer**: clicking any screenshot (or pressing Enter on it) opens it larger with its
    caption over a dark backdrop; Escape, the close button or a click outside closes it, and focus
    goes back to the image you came from.
 
@@ -75,7 +72,9 @@ web-workshop-project/
 │   ├── projects.js    (search + filters)
 │   └── contact.js     (form validation + draft)
 ├── images/
-│   ├── hero-browser.webp        (Nexora, in the hero)
+│   ├── moataz-portfolio-hero.webp (portrait from mo3taz.me)
+│   ├── moataz-portfolio-mark.webp (portfolio mark from mo3taz.me)
+│   ├── hero-browser.webp        (Nexora, archived hero screenshot)
 │   ├── shot-batu.webp           (BATU Talent Hub, home)
 │   ├── shot-batu-services.webp  (BATU Talent Hub, services)
 │   ├── shot-batu-mobile.webp    (BATU Talent Hub at 390px)
@@ -94,8 +93,8 @@ web-workshop-project/
 └── README.md
 ```
 
-The screenshots are the only photographs on the site, and they are all mine. They were taken on
-27 December 2026 from these live addresses, each checked to load before the capture:
+The project screenshots are real captures from live addresses checked before capture. The portrait
+and portfolio mark come from Moataz's own site at mo3taz.me:
 
 | Image | Live source |
 | --- | --- |
@@ -107,11 +106,13 @@ The screenshots are the only photographs on the site, and they are all mine. The
 | `shot-motrix.webp` | https://motrix-hub.vercel.app |
 | `shot-trace.webp` | https://trace-neon-xi.vercel.app |
 | `shot-rahma.webp` | https://rahma-noor.vercel.app |
+| `moataz-portfolio-hero.webp` | https://mo3taz.me/assets/image-a39526e458.webp |
+| `moataz-portfolio-mark.webp` | https://mo3taz.me/pictogram-192.png?v=2 |
 
-Every image is WebP: the card screenshots are 1200x750 and between 16KB and 62KB, the hero is
-1400x875 at 29KB, and the phone capture is 390x844 at 29KB. All of them carry a descriptive `alt`
-text, explicit `width` and `height` so nothing jumps while loading, and `loading="lazy"` except the
-hero, which loads first on purpose.
+All project captures are WebP: the card screenshots are 1200x750 and between 16KB and 62KB. The
+portrait is 768x1584 at 130KB and the portfolio mark is 192x192 at 5KB. Content images have
+descriptive `alt` text and explicit dimensions; the decorative footer mark has empty alt text. The
+hero portrait loads first on purpose.
 
 ## How to run it
 

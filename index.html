@@ -75,12 +75,11 @@
           </div>
         </div>
 
-        <figure class="hero-showcase" data-zoom>
-          <div class="browser-frame">
-            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>nexora-mm.vercel.app</em></div>
-            <img src="images/hero-browser.webp" alt="Screenshot of Nexora, my Arabic life dashboard, open in a desktop browser: the greeting, a clock ring, a 33 percent progress bar for the day and the upcoming alarms list." width="1400" height="875" fetchpriority="high" decoding="async">
+        <figure class="hero-showcase hero-portrait-showcase" data-zoom>
+          <div class="hero-portrait-card">
+            <span class="hero-portrait-wordmark" aria-hidden="true">MOATAZ</span>
+            <img class="hero-portrait-image" src="images/moataz-portfolio-hero.webp" alt="Moataz Mohamed in front of the yellow MOATAZ wordmark from his portfolio." width="768" height="1584" fetchpriority="high" decoding="sync">
           </div>
-          <figcaption>Real screenshot: Nexora, live at nexora-mm.vercel.app</figcaption>
         </figure>
       </div>
     </section>
@@ -90,46 +89,47 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Selected work</p>
-          <h2 class="section-title" id="featured-title">Three products people open every week</h2>
+          <h2 class="section-title" id="featured-title">ICPC Hub and Motrix Hub</h2>
           <p>Different problems, same habit: build it small, make it work on a phone, ship it.</p>
         </div>
 
         <div class="card-grid">
-          <article class="project-card">
-            <figure data-zoom>
-              <img src="images/shot-batu.webp" alt="Screenshot of the BATU Talent Hub home page: an Arabic hero that says discover your talent, two buttons, and a live counter showing 41 students and 27 services." width="1200" height="750" loading="lazy" decoding="async">
-            </figure>
-            <div class="card-body">
-              <p class="card-tag">Marketplace</p>
-              <h3>BATU Talent Hub</h3>
-              <p>A skills and jobs marketplace for the students of my university. Students post what they can do, companies post what they need.</p>
-              <div class="chips">
-                <span class="chip">Next.js</span>
-                <span class="chip">Supabase</span>
-                <span class="chip">Telegram bot</span>
-              </div>
-              <div class="card-links">
-                <a href="project.html">Read the case study</a>
-                <a href="https://batu-hub.vercel.app/" target="_blank" rel="noopener">Live site</a>
-              </div>
-            </div>
-          </article>
 
           <article class="project-card">
             <figure data-zoom>
-              <img src="images/shot-icpc.webp" alt="Screenshot of the ICPC Hub home page: a dark green hero, an Arabic headline, a counter of 1,048 problems and a preview of the problem list." width="1200" height="750" loading="lazy" decoding="async">
+              <img src="images/shot-icpc.webp" alt="Screenshot of the ICPC Hub home page: an Arabic practice interface and a live problem list." width="1200" height="750" loading="lazy" decoding="async">
             </figure>
             <div class="card-body">
               <p class="card-tag">Platform</p>
               <h3>ICPC Hub</h3>
-              <p>Training and contest platform for competitive programming: 500 problems with tests and hints, a contest simulation, and a coach dashboard.</p>
+              <p>An Arabic-first competitive-programming platform for ICPC teams: topic-based practice, step-by-step hints, an in-page editor, timed contests, and a coach dashboard.</p>
               <div class="chips">
                 <span class="chip">Next.js</span>
                 <span class="chip">Postgres</span>
                 <span class="chip">Judge0</span>
               </div>
               <div class="card-links">
+                <a href="project.html">Read the case study</a>
                 <a href="https://icpc-hub.vercel.app" target="_blank" rel="noopener">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure data-zoom>
+              <img src="images/shot-motrix.webp" alt="Screenshot of the Motrix Hub landing page: a purple gradient hero and a mock of the command centre with project and deployment panels." width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="card-body">
+              <p class="card-tag">Platform</p>
+              <h3>Motrix Hub</h3>
+              <p>A command-center foundation for repositories, deployments, websites, environments and incident monitoring.</p>
+              <div class="chips">
+                <span class="chip">Next.js</span>
+                <span class="chip">Supabase</span>
+                <span class="chip">GitHub API</span>
+              </div>
+              <div class="card-links">
+                <a href="https://motrix-hub.vercel.app" target="_blank" rel="noopener">Live site</a>
               </div>
             </div>
           </article>
@@ -152,6 +152,7 @@
               </div>
             </div>
           </article>
+
         </div>
       </div>
     </section>
@@ -195,8 +196,7 @@
         <div class="screen-grid">
           <figure class="screen-card" data-zoom>
             <img src="images/shot-motrix.webp" alt="Screenshot of the Motrix Hub landing page: a purple gradient hero that reads your entire digital world under control, with a mock of the command centre beside it." width="1200" height="750" loading="lazy" decoding="async">
-            <figcaption>Motrix Hub, the dashboard I open before I start working.</figcaption>
-          </figure>
+            </figure>
           <figure class="screen-card" data-zoom>
             <img src="images/shot-engezny.webp" alt="Screenshot of the Engezny dashboard: the header for the day, four status tiles with real numbers, and the sidebar of sections." width="1200" height="750" loading="lazy" decoding="async">
             <figcaption>Engezny, my personal OS: tasks, notes and the day in one screen.</figcaption>
@@ -263,6 +263,7 @@
         <ul>
           <li><a href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="footer-portfolio" href="https://mo3taz.me" target="_blank" rel="noopener noreferrer"><img src="images/moataz-portfolio-mark.webp" alt="" width="24" height="24" loading="lazy" decoding="async">Portfolio</a></li>
           <li><a href="mailto:mtzm2225@gmail.com">mtzm2225@gmail.com</a></li>
         </ul>
       </div>
