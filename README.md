@@ -15,14 +15,18 @@ The visual identity is two colours and one accent: near-black background, off-wh
 gold for anything you can click or that needs attention. Two typefaces: Sora for headings, Inter
 for text. No flashing, no strong glow, nothing that moves on its own.
 
+Every picture on the site is a real screenshot of one of my live projects, not a drawing and not a
+stock photo. Each one was captured from the running site, cropped to 16:10, compressed to WebP, and
+given a descriptive `alt` text.
+
 ## Pages
 
 | Page | File | What is on it |
 | --- | --- | --- |
 | Home | `index.html` | Intro, three featured projects, how I work, a note about this build |
 | About | `about.html` | Who I am, how I got here, the tools I use |
-| Projects | `projects.html` | Eight projects with a live search box and filters by type |
-| Case study | `project.html` | BATU Talent Hub: the problem, the build, the result, in four tabs |
+| Projects | `projects.html` | Eight projects, each with a screenshot of the live site, a live search box and filters by type |
+| Case study | `project.html` | BATU Talent Hub: the problem, the build, the result, in four tabs, with three real screenshots |
 | Contact | `contact.html` | A validated contact form plus direct contact details |
 
 Every page has the same navigation bar and the same footer, with the current page marked in gold.
@@ -51,6 +55,9 @@ Each page has its own `<title>` and its own meta description.
    is saved as a draft in `localStorage` while you type.
 6. **Scroll reveal**: sections fade up once when they enter the viewport, and the animation is
    skipped entirely when the system asks for reduced motion.
+7. **Screenshot viewer**: clicking any screenshot (or pressing Enter on it) opens it larger with its
+   caption over a dark backdrop; Escape, the close button or a click outside closes it, and focus
+   goes back to the image you came from.
 
 ## File structure
 
@@ -68,23 +75,43 @@ web-workshop-project/
 │   ├── projects.js    (search + filters)
 │   └── contact.js     (form validation + draft)
 ├── images/
-│   ├── hero-art.webp
-│   ├── about-art.webp
-│   ├── work-batu.webp
-│   ├── work-sanad.webp
-│   ├── work-icpc.webp
-│   ├── work-engezny.webp
-│   ├── work-motrix.webp
-│   ├── work-nexora.webp
-│   ├── work-trace.webp
-│   ├── work-rahma.webp
-│   ├── og-cover.webp
+│   ├── hero-browser.webp        (Nexora, in the hero)
+│   ├── shot-batu.webp           (BATU Talent Hub, home)
+│   ├── shot-batu-services.webp  (BATU Talent Hub, services)
+│   ├── shot-batu-mobile.webp    (BATU Talent Hub at 390px)
+│   ├── shot-sanad.webp          (Sanad, home)
+│   ├── shot-icpc.webp           (ICPC Hub, home)
+│   ├── shot-engezny.webp        (Engezny, dashboard)
+│   ├── shot-motrix.webp         (Motrix Hub, home)
+│   ├── shot-nexora.webp         (Nexora, dashboard)
+│   ├── shot-trace.webp          (TRACE, sign-in)
+│   ├── shot-rahma.webp          (Rahma & Noor, home)
+│   ├── hero-art.webp            (artwork, kept for the archive)
+│   ├── about-art.webp           (artwork, kept for the archive)
+│   ├── work-*.webp              (the first artwork set, kept for the archive)
+│   ├── og-cover.webp            (share card)
 │   └── favicon.svg
 └── README.md
 ```
 
-All images are original artwork drawn for this project and exported as WebP, each under 300KB, with
-descriptive `alt` text.
+The screenshots are the only photographs on the site, and they are all mine. They were taken on
+27 December 2026 from these live addresses, each checked to load before the capture:
+
+| Image | Live source |
+| --- | --- |
+| `hero-browser.webp`, `shot-nexora.webp` | https://nexora-mm.vercel.app |
+| `shot-batu.webp`, `shot-batu-services.webp`, `shot-batu-mobile.webp` | https://batu-hub.vercel.app |
+| `shot-sanad.webp` | Sanad, from my own project captures (the repo is public: `sanad-showcase`) |
+| `shot-icpc.webp` | https://icpc-hub.vercel.app |
+| `shot-engezny.webp` | https://engeznyyy.vercel.app |
+| `shot-motrix.webp` | https://motrix-hub.vercel.app |
+| `shot-trace.webp` | https://trace-neon-xi.vercel.app |
+| `shot-rahma.webp` | https://rahma-noor.vercel.app |
+
+Every image is WebP: the card screenshots are 1200x750 and between 16KB and 62KB, the hero is
+1400x875 at 29KB, and the phone capture is 390x844 at 29KB. All of them carry a descriptive `alt`
+text, explicit `width` and `height` so nothing jumps while loading, and `loading="lazy"` except the
+hero, which loads first on purpose.
 
 ## How to run it
 
@@ -104,6 +131,12 @@ The site is static, so there is nothing to install.
 Tested at 375px (mobile), 768px (tablet) and 1280px (desktop): no horizontal scrolling, no
 overlapping text, the project grid drops from three columns to two to one, and the menu turns into
 a button below 720px.
+
+## What changed after the first version
+
+The first version of this site used geometric line artwork for every project. This version replaces
+it with screenshots of the real products, adds the screenshot viewer, and keeps the same identity,
+the same five pages and the same interactions underneath.
 
 ## Notes
 

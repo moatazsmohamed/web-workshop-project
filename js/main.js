@@ -99,4 +99,72 @@
       });
     });
   }
+
+  /* ---------- مكبّر الصور ---------- */
+  var zoomImages = Array.prototype.slice.call(document.querySelectorAll('[data-zoom] img'));
+
+  if (zoomImages.length) {
+    var box = document.createElement("div");
+    box.className = "lightbox";
+    box.setAttribute("role", "dialog");
+    box.setAttribute("aria-modal", "true");
+    box.setAttribute("aria-label", "Screenshot viewer");
+    box.hidden = true;
+    box.innerHTML =
+      '<button class="lightbox-close" type="button" aria-label="Close the image">&#215;</button>' +
+      '<figure><img alt=""><figcaption></figcaption></figure>';
+    document.body.appendChild(box);
+
+    var boxImage = box.querySelector("img");
+    var boxCaption = box.querySelector("figcaption");
+    var closeButton = box.querySelector(".lightbox-close");
+    var lastFocused = null;
+
+    function closeBox() {
+      box.hidden = true;
+      boxImage.removeAttribute("src");
+      document.body.style.overflow = "";
+      if (lastFocused) {
+        lastFocused.focus();
+      }
+    }
+
+    function openBox(image) {
+      var figure = image.closest("figure");
+      var caption = figure ? figure.querySelector("figcaption") : null;
+      boxImage.src = image.currentSrc || image.src;
+      boxImage.alt = image.alt;
+      boxCaption.textContent = caption ? caption.textContent.trim() : image.alt;
+      lastFocused = image;
+      box.hidden = false;
+      document.body.style.overflow = "hidden";
+      closeButton.focus();
+    }
+
+    zoomImages.forEach(function (image) {
+      image.setAttribute("tabindex", "0");
+      image.setAttribute("role", "button");
+      image.addEventListener("click", function () {
+        openBox(image);
+      });
+      image.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openBox(image);
+        }
+      });
+    });
+
+    closeButton.addEventListener("click", closeBox);
+    box.addEventListener("click", function (event) {
+      if (event.target === box) {
+        closeBox();
+      }
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && !box.hidden) {
+        closeBox();
+      }
+    });
+  }
 })();

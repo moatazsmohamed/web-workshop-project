@@ -75,9 +75,12 @@
           </div>
         </div>
 
-        <figure class="hero-art">
-          <img src="images/hero-art.webp" alt="Gold geometric artwork: a circle of thin lines over a black grid, with the letter M in the centre." width="1000" height="1150">
-          <figcaption>Original artwork, drawn for this site</figcaption>
+        <figure class="hero-showcase" data-zoom>
+          <div class="browser-frame">
+            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>nexora-mm.vercel.app</em></div>
+            <img src="images/hero-browser.webp" alt="Screenshot of Nexora, my Arabic life dashboard, open in a desktop browser: the greeting, a clock ring, a 33 percent progress bar for the day and the upcoming alarms list." width="1400" height="875" fetchpriority="high" decoding="async">
+          </div>
+          <figcaption>Real screenshot: Nexora, live at nexora-mm.vercel.app</figcaption>
         </figure>
       </div>
     </section>
@@ -93,8 +96,8 @@
 
         <div class="card-grid">
           <article class="project-card">
-            <figure>
-              <img src="images/work-batu.webp" alt="Gold line drawing of a hub with spokes pointing out to smaller nodes." width="1200" height="750">
+            <figure data-zoom>
+              <img src="images/shot-batu.webp" alt="Screenshot of the BATU Talent Hub home page: an Arabic hero that says discover your talent, two buttons, and a live counter showing 41 students and 27 services." width="1200" height="750" loading="lazy" decoding="async">
             </figure>
             <div class="card-body">
               <p class="card-tag">Marketplace</p>
@@ -113,8 +116,8 @@
           </article>
 
           <article class="project-card">
-            <figure>
-              <img src="images/work-icpc.webp" alt="Gold curly braces over a dark panel, drawn as a symbol for a code contest." width="1200" height="750">
+            <figure data-zoom>
+              <img src="images/shot-icpc.webp" alt="Screenshot of the ICPC Hub home page: a dark green hero, an Arabic headline, a counter of 1,048 problems and a preview of the problem list." width="1200" height="750" loading="lazy" decoding="async">
             </figure>
             <div class="card-body">
               <p class="card-tag">Platform</p>
@@ -132,8 +135,8 @@
           </article>
 
           <article class="project-card">
-            <figure>
-              <img src="images/work-rahma.webp" alt="Gold arch shape with a small lamp at the centre, drawn as a calm doorway." width="1200" height="750">
+            <figure data-zoom>
+              <img src="images/shot-rahma.webp" alt="Screenshot of the Rahma and Noor home page: a misty olive grove behind a dua card for my late grandmother." width="1200" height="750" loading="lazy" decoding="async">
             </figure>
             <div class="card-body">
               <p class="card-tag">Community</p>
@@ -180,6 +183,32 @@
       </div>
     </section>
 
+    <!-- شاشات حقيقية -->
+    <section class="section-tight" aria-labelledby="screens-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Real screens</p>
+          <h2 class="section-title" id="screens-title">The products, as they look today</h2>
+          <p>Not mockups and not drawings: these are screenshots taken from the live sites. Click one to see it bigger.</p>
+        </div>
+
+        <div class="screen-grid">
+          <figure class="screen-card" data-zoom>
+            <img src="images/shot-motrix.webp" alt="Screenshot of the Motrix Hub landing page: a purple gradient hero that reads your entire digital world under control, with a mock of the command centre beside it." width="1200" height="750" loading="lazy" decoding="async">
+            <figcaption>Motrix Hub, the dashboard I open before I start working.</figcaption>
+          </figure>
+          <figure class="screen-card" data-zoom>
+            <img src="images/shot-engezny.webp" alt="Screenshot of the Engezny dashboard: the header for the day, four status tiles with real numbers, and the sidebar of sections." width="1200" height="750" loading="lazy" decoding="async">
+            <figcaption>Engezny, my personal OS: tasks, notes and the day in one screen.</figcaption>
+          </figure>
+          <figure class="screen-card" data-zoom>
+            <img src="images/shot-trace.webp" alt="Screenshot of the TRACE sign-in page: the login form on one side and the asset journey diagram from origin to closed on the other." width="1200" height="750" loading="lazy" decoding="async">
+            <figcaption>TRACE, where every asset movement is signed and logged.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- عن الموقع نفسه -->
     <section class="section-tight" aria-labelledby="build-title">
       <div class="container">
@@ -188,9 +217,10 @@
           <h2 class="section-title" id="build-title">Five pages, no framework, no template</h2>
           <p>
             This site is the Web Workshop project: five HTML pages sharing one stylesheet and three
-            small JavaScript files. The menu, the live project filter, the theme switch and the form
-            validation are written from scratch. The artwork is drawn for this site, and the images
-            are compressed WebP.
+            small JavaScript files. The menu, the live project filter, the theme switch, the image
+            viewer and the form validation are written from scratch. Every screenshot on the site was
+            taken from one of my live projects, compressed to WebP and served with a descriptive alt
+            text.
           </p>
         </div>
       </div>
