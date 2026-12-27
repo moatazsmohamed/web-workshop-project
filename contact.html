@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Moataz Mohamed | Let's build something</title>
+  <meta name="description" content="Contact form for Moataz Mohamed: send a message about a project, a job or a question. The form checks every field before it sends.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Contact Moataz Mohamed">
+  <meta property="og:description" content="Send a message about a project, a job or a question.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og-cover.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- الهيدر والمنيو -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Moataz <em>Mohamed</em></span>
+      </a>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch between dark and light theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html" class="is-current" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h1 class="section-title">Tell me what you are building</h1>
+          <p>
+            A project, a job, a bug in one of my sites, or a question about how something was built.
+            I read everything and answer as soon as I can.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- الفورم -->
+          <div class="form-card">
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="name">Your name <span class="req">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" aria-describedby="nameError">
+                <span class="error-msg" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError">
+                <span class="error-msg" id="emailError" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="subject">What is it about? <span class="req">*</span></label>
+                <select id="subject" name="subject" aria-describedby="subjectError">
+                  <option value="">Choose one</option>
+                  <option value="project">A new project</option>
+                  <option value="job">A job or a team</option>
+                  <option value="bug">Something broken on my site</option>
+                  <option value="other">Something else</option>
+                </select>
+                <span class="error-msg" id="subjectError" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="message">Your message <span class="req">*</span></label>
+                <textarea id="message" name="message" aria-describedby="messageError"></textarea>
+                <span class="error-msg" id="messageError" role="alert"></span>
+                <p class="form-note">Draft is saved in this browser while you type, so nothing is lost if you close the tab.</p>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Send message</button>
+
+              <div class="form-status" id="formStatus" role="status" tabindex="-1"></div>
+            </form>
+          </div>
+
+          <!-- بيانات التواصل -->
+          <div>
+            <h2 class="section-title" style="font-size: 1.3rem;">Or reach me directly</h2>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:mtzm2225@gmail.com">mtzm2225@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>GitHub</strong>
+                  <a href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">github.com/moatazsmohamed</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399" target="_blank" rel="noopener">Moataz Mohamed</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Where I am</strong>
+                  <span>Alexandria, Egypt (GMT+2)</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="muted" style="margin-top: 26px; font-size: 0.9rem;">
+              This site is a course project with no backend, so the form does not send email. It
+              validates every field, saves a draft in your browser, and shows the success message a
+              real form would show. For a real reply, use the email above.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Moataz Mohamed</p>
+        <p>Frontend and full-stack developer in Alexandria, Egypt. Arabic-first products, built to be used.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="project.html">Case study</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Elsewhere</h2>
+        <ul>
+          <li><a href="https://github.com/moatazsmohamed" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:mtzm2225@gmail.com">mtzm2225@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Moataz Mohamed. Web Workshop project.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
